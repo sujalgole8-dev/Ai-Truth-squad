@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VeritasAI | AI Truth Verification Engine</title>
+    <meta name="description" content="State-of-the-art AI forensic analysis to detect deepfakes, manipulated images, and misinformation.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="index.css">
+<body>
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <nav class="container" style="padding: 2rem; display: flex; justify-content: space-between; align-items: center;">
+        <div class="logo" style="font-family: var(--font-heading); font-size: 1.5rem; font-weight: 800; display: flex; align-items: center; gap: 0.5rem;">
+            <div style="width: 32px; height: 32px; background: linear-gradient(135deg, var(--primary), var(--secondary)); border-radius: 8px;"></div>
+            Veritas<span style="color: var(--primary);">AI</span>
+        </div>
+        <div class="nav-links" style="display: flex; gap: 2rem; align-items: center;">
+            <a href="#how-it-works" style="color: var(--text-muted); text-decoration: none; font-size: 0.9rem;">How it Works</a>
+            <a href="#technologies" style="color: var(--text-muted); text-decoration: none; font-size: 0.9rem;">Technology</a>
+        </div>
+    </nav>
+
+    <main>
+    <div id="landing-page">
+        <!-- Hero Section -->
+        <section class="hero container" style="text-align: center; padding-top: 4rem;">
+            <div class="badge" style="display: inline-block; padding: 0.4rem 1rem; background: var(--border-glass); border-radius: 2rem; font-size: 0.75rem; font-weight: 600; margin-bottom: 2rem; border: 1px solid rgba(255,255,255,0.05);">
+                <span style="color: var(--primary);">NEW</span> 8-Layer Forensic Scan v2.0
+            </div>
+            <h1 style="font-size: 4.5rem; line-height: 1.1; margin-bottom: 1.5rem; max-width: 900px; margin-left: auto; margin-right: auto;">
+                Unmasking the <span class="gradient-text">Digital Shadow</span>
+            </h1>
+            <p style="color: var(--text-muted); font-size: 1.25rem; max-width: 600px; margin: 0 auto 3rem;">
+                State-of-the-art AI forensic engine to verify truth in an era of deepfakes and algorithmic misinformation.
+            </p>
+            <div class="hero-actions" style="display: flex; justify-content: center; gap: 1rem;">
+                <button onclick="showTool()" class="btn btn-primary">Start Verification</button>
+                <a href="#demo" class="btn btn-outline">Watch Demo</a>
+            </div>
+        </section>
+
+        <!-- How it Works Section -->
+        <section id="how-it-works" class="container">
+            <h2 style="text-align: center; margin-bottom: 0.5rem;">How it Works</h2>
+            <p style="text-align: center; color: var(--text-muted); margin-bottom: 4rem;">Four simple steps from upload to verified result</p>
+            <div class="dashboard-grid">
+                <div class="glass-card finding-card">
+                    <h3 style="color: var(--primary); font-size: 2.5rem; margin-bottom: 1rem;">01</h3>
+                    <h4>Upload Media</h4>
+                    <p style="color: var(--text-muted); font-size: 0.85rem;">User uploads any image or video via drag-and-drop or file picker on the web interface.</p>
+                </div>
+                <!-- ... other steps ... -->
+                <div class="glass-card finding-card">
+                    <h3 style="color: var(--primary); font-size: 2.5rem; margin-bottom: 1rem;">02</h3>
+                    <h4>AI Forensic Engine</h4>
+                    <p style="color: var(--text-muted); font-size: 0.85rem;">VeritasAI performs 8-dimensional forensic scan: pixels, faces, lighting, compression, artifacts.</p>
+                </div>
+                <div class="glass-card finding-card">
+                    <h3 style="color: var(--primary); font-size: 2.5rem; margin-bottom: 1rem;">03</h3>
+                    <h4>Verdict Report</h4>
+                    <p style="color: var(--text-muted); font-size: 0.85rem;">Full report with verdict, 0–100% score, 4 finding cards, and detailed AI written analysis.</p>
+                </div>
+                <div class="glass-card finding-card">
+                    <h3 style="color: var(--primary); font-size: 2.5rem; margin-bottom: 1rem;">04</h3>
+                    <h4>Share & Act</h4>
+                    <p style="color: var(--text-muted); font-size: 0.85rem;">User can share verdict link, report content, or export findings for fact-checking purposes.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- System Architecture Section -->
+        <section id="architecture" class="container">
+            <h2 style="text-align: center; margin-bottom: 0.5rem;">System Architecture</h2>
+            <p style="text-align: center; color: var(--text-muted); margin-bottom: 4rem;">Three-layer architecture — Frontend → AI Engine → Output</p>
+            
+            <div class="arch-grid">
+                <div class="arch-col">
+                    <div class="arch-title">Frontend</div>
+                    <div class="arch-item"><div class="arch-dot"></div> React/HTML5 Web App</div>
+                    <div class="arch-item"><div class="arch-dot"></div> Drag & Drop Upload UI</div>
+                    <div class="arch-item"><div class="arch-dot"></div> Real-time scan animation</div>
+                    <div class="arch-item"><div class="arch-dot"></div> Results dashboard</div>
+                    <div class="arch-item"><div class="arch-dot"></div> Mobile responsive</div>
+                </div>
+                <div class="arch-col" style="background: rgba(255,255,255,0.02);">
+                    <div class="arch-title" style="background: var(--primary); color: var(--bg-deep);">AI Engine</div>
+                    <div class="arch-item"><div class="arch-dot"></div> Claude Sonnet 4.5 API</div>
+                    <div class="arch-item"><div class="arch-dot"></div> Base64 image encoding</div>
+                    <div class="arch-item"><div class="arch-dot"></div> Structured JSON prompts</div>
+                    <div class="arch-item"><div class="arch-dot"></div> 8-layer forensic scan</div>
+                    <div class="arch-item"><div class="arch-dot"></div> Probability scoring</div>
+                </div>
+                <div class="arch-col">
+                    <div class="arch-title">Output</div>
+                    <div class="arch-item"><div class="arch-dot"></div> Verdict: 4 categories</div>
+                    <div class="arch-item"><div class="arch-dot"></div> 0–100% risk score</div>
+                    <div class="arch-item"><div class="arch-dot"></div> 4 forensic finding cards</div>
+                    <div class="arch-item"><div class="arch-dot"></div> Detailed AI analysis</div>
+                    <div class="arch-item"><div class="arch-dot"></div> Privacy: zero storage</div>
+                </div>
+            </div>
+            <p style="text-align: center; font-size: 0.75rem; color: var(--text-dim); margin-top: 2rem;">
+                💡 All processing via Anthropic API — no backend server required. Deployable as a static web application.
+            </p>
+        </section>
+
+        <!-- Technologies Used Section -->
+        <section id="technologies" class="container" style="padding-bottom: 10rem;">
+            <h2 style="text-align: center; margin-bottom: 0.5rem;">Technologies Used</h2>
+            <p style="text-align: center; color: var(--text-muted); margin-bottom: 4rem;">Built on modern, lightweight, zero-dependency stack</p>
+            
+            <div class="tech-grid">
+                <div class="glass-card tech-card">
+                    <span class="tech-tag">AI Engine</span>
+                    <h4>Claude Sonnet 4.5</h4>
+                    <p style="color: var(--text-muted); font-size: 0.8rem; margin-top: 0.5rem;">Anthropic's frontier model performing visual forensic reasoning.</p>
+                </div>
+                <div class="glass-card tech-card">
+                    <span class="tech-tag">Frontend</span>
+                    <h4>HTML5 / CSS3 / JS</h4>
+                    <p style="color: var(--text-muted); font-size: 0.8rem; margin-top: 0.5rem;">Vanilla web stack — zero framework dependency, instant load.</p>
+                </div>
+                <div class="glass-card tech-card">
+                    <span class="tech-tag">Backend</span>
+                    <h4>Anthropic API</h4>
+                    <p style="color: var(--text-muted); font-size: 0.8rem; margin-top: 0.5rem;">Direct REST API integration with base64 image encoding.</p>
+                </div>
+                <div class="glass-card tech-card">
+                    <span class="tech-tag">Privacy</span>
+                    <h4>Client-Side Only</h4>
+                    <p style="color: var(--text-muted); font-size: 0.8rem; margin-top: 0.5rem;">Files converted in-browser — no server, no data leakage.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer Call to Action -->
+        <section style="background: linear-gradient(to top, var(--bg-surface), transparent); text-align: center; padding: 10rem 0;">
+            <h2 style="font-size: 3.5rem; margin-bottom: 2rem;">The <span class="gradient-text">Verdict</span> is In.</h2>
+            <p style="color: var(--text-muted); margin-bottom: 3rem; max-width: 600px; margin-left: auto; margin-right: auto;">
+                VeritasAI arms every person with the power to verify what they see before they share, act, or believe.
+            </p>
+            <button onclick="showTool()" class="btn btn-primary" style="padding: 1.25rem 3rem; font-size: 1.1rem;">Upload. Analyze. Know the Truth. </button>
+        </section>
+    </div>
+
+    <div id="tool-page" style="display: none;">
+        <!-- Verification Zone -->
+        <section id="verify" class="container">
+            <div class="glass-card" id="upload-card" style="max-width:800px;margin:0 auto;min-height:380px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border-style:dashed;border-width:2px;position:relative;overflow:hidden;">
+                <div id="scanner" style="display:none;position:absolute;top:0;left:0;width:100%;height:4px;background:linear-gradient(90deg,transparent,var(--primary),transparent);animation:scanLine 1.5s infinite linear;z-index:10;"></div>
+                <div style="font-size:3.5rem;margin-bottom:1.5rem;opacity:0.6;">🔍</div>
+                <h3 style="margin-bottom:0.5rem;">Upload Media for Forensic Analysis</h3>
+                <p style="color:var(--text-muted);margin-bottom:2rem;">Drag and drop images (JPG, PNG, GIF, WEBP)</p>
+                <input type="file" id="media-upload" hidden accept="image/*">
+                <button class="btn btn-primary" onclick="document.getElementById('media-upload').click()">Select Image</button>
+                <p style="font-size:0.7rem;color:var(--text-dim);margin-top:2rem;">
+                    🔒 100% Private — All analysis runs locally in your browser. No data sent anywhere.
+                </p>
+            </div>
+        </section>
+
+        <!-- Results Dashboard (Hidden by default) -->
+        <section id="results" class="container" style="display:none;">
+            <div class="glass-card" style="padding:4rem 2rem;">
+                <div class="risk-meter-container">
+                    <svg class="risk-svg" width="200" height="200">
+                        <circle class="risk-circle-bg" cx="100" cy="100" r="90"></circle>
+                        <circle class="risk-circle-fill" cx="100" cy="100" r="90" id="risk-circle"></circle>
+                    </svg>
+                    <div class="risk-value">
+                        <div class="risk-percentage" id="risk-text">0%</div>
+                        <div class="risk-label">Authenticity</div>
+                    </div>
+                </div>
+
+                <div style="text-align:center;margin-bottom:4rem;">
+                    <h2 id="verdict-label" style="font-size:3rem;margin-bottom:0.5rem;text-transform:uppercase;letter-spacing:2px;">Analyzing...</h2>
+                    <p id="verdict-desc" style="color:var(--text-muted);">The forensic engine is performing an 8-layer deep scan.</p>
+                </div>
+
+                <div class="dashboard-grid" id="findings-grid"></div>
+
+                <div style="margin-top:4rem;text-align:center; display: flex; justify-content: center; gap: 1rem;">
+                    <button class="btn btn-outline" onclick="window.location.reload()">New Verification</button>
+                    <button class="btn btn-outline" onclick="showIntro()">Back to Home</button>
+                </div>
+            </div>
+        </section>
+    </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
